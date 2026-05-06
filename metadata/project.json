@@ -1,0 +1,32 @@
+{
+  "index": 531,
+  "phase": 2,
+  "batch": 59,
+  "name": "forge-store-column-runner",
+  "planned_name": "forge-store-column-runner",
+  "language": "Swift",
+  "category": "Databases",
+  "goal": "Develop a Swift command-oriented project for column scenarios with log and snapshot fixtures, replay consistency checks, and single-node deterministic mode.",
+  "repository_url": "https://github.com/ZachL111/forge-store-column-runner",
+  "verification_command": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/verify.ps1",
+  "model": {
+    "inputs": [
+      "demand",
+      "capacity",
+      "latency",
+      "risk",
+      "weight"
+    ],
+    "threshold": 153,
+    "risk_penalty": 5,
+    "latency_penalty": 2,
+    "weight_bonus": 2,
+    "decision_rule": "accept when score is greater than or equal to threshold, otherwise review"
+  },
+  "quality_gates": [
+    "readme constraint scan",
+    "fixture presence check",
+    "metadata JSON parse",
+    "language verifier"
+  ]
+}
