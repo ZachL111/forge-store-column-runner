@@ -1,0 +1,6 @@
+name,focus,signal,slack,drag,confidence,score,lane
+baseline,index fit,77,52,14,88,252,ship
+stress,join width,57,41,19,93,191,ship
+edge,constraint risk,47,23,20,82,139,watch
+recovery,plan drift,69,26,24,79,171,ship
+stale,index fit,75,48,24,78,204,ship

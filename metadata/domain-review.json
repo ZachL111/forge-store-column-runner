@@ -1,0 +1,73 @@
+{
+  "repo": "forge-store-column-runner",
+  "language": "Swift",
+  "category": "Databases",
+  "goal": "Develop a Swift command-oriented project for column scenarios with log and snapshot fixtures, replay consistency checks, and single-node deterministic mode.",
+  "review_model": {
+    "terms": [
+      "index fit",
+      "join width",
+      "constraint risk",
+      "plan drift"
+    ],
+    "lanes": [
+      "ship",
+      "watch",
+      "hold"
+    ],
+    "score": "signal * 2 + slack + confidence - drag * 3",
+    "purpose": "surface the domain-specific cases that need the most careful review"
+  },
+  "cases": [
+    {
+      "name": "baseline",
+      "focus": "index fit",
+      "signal": 77,
+      "slack": 52,
+      "drag": 14,
+      "confidence": 88,
+      "score": 252,
+      "lane": "ship"
+    },
+    {
+      "name": "stress",
+      "focus": "join width",
+      "signal": 57,
+      "slack": 41,
+      "drag": 19,
+      "confidence": 93,
+      "score": 191,
+      "lane": "ship"
+    },
+    {
+      "name": "edge",
+      "focus": "constraint risk",
+      "signal": 47,
+      "slack": 23,
+      "drag": 20,
+      "confidence": 82,
+      "score": 139,
+      "lane": "watch"
+    },
+    {
+      "name": "recovery",
+      "focus": "plan drift",
+      "signal": 69,
+      "slack": 26,
+      "drag": 24,
+      "confidence": 79,
+      "score": 171,
+      "lane": "ship"
+    },
+    {
+      "name": "stale",
+      "focus": "index fit",
+      "signal": 75,
+      "slack": 48,
+      "drag": 24,
+      "confidence": 78,
+      "score": 204,
+      "lane": "ship"
+    }
+  ]
+}
